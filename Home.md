@@ -8,6 +8,21 @@ _Según Historiadores, la música se remonta hacia unos 51 millones de años atr
 _Cuando el Homo Sapiens comenzó a ser capaz de imitar los sonidos de la naturaleza y diferenciarlos de los que constituían la estructura de su lenguaje, fue entonces llamado Homo musicus,  comenzaron a perfilarse las primeras expresiones musicales asociadas a un hecho colectivo, rituales funerarios, cacerías y ceremonias vinculadas a la fertilidad, en este punto la música comenzó a ser parte de la vida del ser._
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/1.jpg)
 
+# Conceptos Básicos
+
+## Cualidades del Sonido
+
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/40.jpg) 
+
+### Altura
+
+_La altura depende de la frecuencia de onda, en otras palabras define que tan grave o agudo es el sonido, utilizando como medición en la música las notas musicales._
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/42.jpg)
+
+### Duración 
+_La duración es el termino usado para referirse a el tiempo que trascurre en un periodo de sonido, este depende de la longitud de onda, es decir de lo largo o corto de un sonido. En música, la duración se mide por medio de las figuras musicales._
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/43.jpg)
+
 # Un Poco a Cerca de Evolución
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/3.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/4.jpg)
@@ -23,9 +38,29 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 **Si quieres saber mas a cerca de Sonic Pi:**  
 [https://sonic-pi.net/tutorial.html](https://sonic-pi.net/tutorial.html)
 
-# Canciones en Sonic Pi
+***
 
-**La Lechuza** 
+
+# Canciones en Sonic Pi
+_Para hacer musica en Sonic Pi no tienes que tener mayores conocimientos, es decir, ser musíco para ello, con el hecho de conocer algunos codigos para recrear distintas canciones._
+# Primer Nivel
+_Para estas canciones solo es necesario usar 3 o 4 etiquetas:_
+* ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/71.JPG)
+
+_Este código permite destinar la duración de de los tiempos, es decir, dependiendo el numero que pongas, estableces que tan lento o rápido va la melodía._ 
+* ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/72.JPG)
+
+_Este código permite escoger el tipo de sonido que le quieres dar a las notas de la canción, es decir, por ejemplo si quieres que suene como si la tocaran en piano o en guitarra._ 
+* ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/73.JPG)
+
+_Este código permite delegar la altura del sonido, es decir la nota musical que quieres que suene, por ejemplo un Do o un Re._ 
+* ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/74.JPG)
+
+_Este código permite destinar dependiendo el numero que pongas la duración de cada silencio._ 
+
+***
+
+### **La Lechuza** 
 
 
 **Notas:**
@@ -49,8 +84,9 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/7.jpg)
 
-# Feliz Cumpleaños
+***
 
+### **Feliz Cumpleaños**
 
 **Notas:**
 * DO DO RE DO FA MI 
@@ -67,7 +103,9 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/11.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/12.jpg)
 
-# Estrellita
+***
+
+### **Estrellita**
 
 
 **Notas:**
@@ -89,7 +127,9 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/22.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/23.jpg)
 
-# Himno de la Alegria 
+***
+
+### **Himno de la Alegría**
 
 
 **Notas:**
@@ -110,7 +150,7 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/32.jpg)
 
-
+***
 
 # Referencias
 * [https://www.ecured.cu/Historia_de_la_m%C3%BAsica](https://www.ecured.cu/Historia_de_la_m%C3%BAsica)
