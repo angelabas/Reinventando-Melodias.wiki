@@ -13,7 +13,7 @@ _Cuando el Homo Sapiens comenzó a ser capaz de imitar los sonidos de la natural
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/4.jpg)
 
 **Conoce más a cerca de la historia de la música en:**
-[https://www.youtube.com/watch?v=hKwWMtAIQwU](no)
+[https://www.youtube.com/watch?v=hKwWMtAIQwU](https://www.youtube.com/watch?v=hKwWMtAIQwU)
 
 ***
 
@@ -21,7 +21,7 @@ _Cuando el Homo Sapiens comenzó a ser capaz de imitar los sonidos de la natural
 _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo utilizan a aprender a programar a la vez que se divierten con la música.  Sam ha colaborado con educadores a fin de elaborar materiales de enseñanza sobre informática para las escuelas de educación primaria.  Ha colaborado asimismo con artistas a fin de experimentar con el potencial del software.  La última fase del proyecto, denominada “Sonic Pi Live and Coding”, tiene como finalidad hacer del Sonic Pi un instrumento musical plenamente evolucionado que se pueda utilizar en las actuaciones en directo._
 
 **Si quieres saber mas a cerca de Sonic Pi:**  
-[https://sonic-pi.net/tutorial.html](no)
+[https://sonic-pi.net/tutorial.html](https://sonic-pi.net/tutorial.html)
 
 # Canciones en Sonic Pi
 
@@ -113,6 +113,7 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 
 
 # Referencias
-* [https://www.ecured.cu/Historia_de_la_m%C3%BAsica](no)
-* [http://www.wipo.int/wipo_magazine/es/2015/03/article_0007.html](no)
+* [https://www.ecured.cu/Historia_de_la_m%C3%BAsica](https://www.ecured.cu/Historia_de_la_m%C3%BAsica)
+* [http://www.wipo.int/wipo_magazine/es/2015/03/article_0007.html](http://www.wipo.int/wipo_magazine/es/2015/03/article_0007.html)
+
      
