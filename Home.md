@@ -42,6 +42,7 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/5.jpg)
 
 **Código:**
+
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/2.jpg)
 
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/8.jpg)
@@ -62,6 +63,7 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/61.jpg)
 
 **Código:**
+
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/11.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/12.jpg)
 
@@ -78,12 +80,15 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
     
 
 **En el Pentagrama:**
-![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/9.jpg)
+
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/9.JPG)
 
 **Código:**
+
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/21.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/22.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/23.jpg)
+
 # Himno de la Alegria 
 
 
@@ -100,6 +105,7 @@ _El Sonic Pi es un proyecto social, más que comercial.  Alienta a quienes lo ut
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/10.jpg)
 
 **Código:**
+
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/31.jpg)
 
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/32.jpg)
