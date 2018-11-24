@@ -23,6 +23,13 @@ _La altura depende de la frecuencia de onda, en otras palabras define que tan gr
 _La duración es el termino usado para referirse a el tiempo que trascurre en un periodo de sonido, este depende de la longitud de onda, es decir de lo largo o corto de un sonido. En música, la duración se mide por medio de las figuras musicales._
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/43.jpg)
 
+### Intensidad
+_La intensidad es la cualidad del sonido que permite diferenciar un sonido suave de uno fuerte, esto se debe a la intensidad acústica del sonido y el área que se recorre. Las unidades básicas son vatios/m2 o vatios/cm2._
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/44.jpg)
+
+### Timbre 
+_El timbre es quien permite diferenciar los objetos sonoros, es decir, encontrar la diferencia entre el sonido de un violín y el de una guitarra, esto se puede observar en la forma, la frecuencia y la fuerza de la onda._
+![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/45.jpg)
 # Un Poco a Cerca de Evolución
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/3.jpg)
 ![no](https://github.com/angelabas/Reinventando-Melodias/blob/master/4.jpg)
